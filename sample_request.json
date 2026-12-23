@@ -1,0 +1,15 @@
+{
+  "message": "Is mahine food par kitna kharch hua?",
+  "profile": { "name": "Rahul", "language": "hinglish" },
+  "context": null,
+  "data": {
+    "transactions": [
+      { "type": "expense", "amount": 250, "category": "Food", "description": "Zomato", "date": "2026-12-20" },
+      { "type": "expense", "amount": 400, "category": "Food", "description": "Dominos", "date": "2026-11-12" }
+    ],
+    "budgets": [{ "category": "Food", "limit": 3000 }],
+    "goals": [{ "name": "Laptop", "target": 50000, "saved": 5000, "target_date": "2027-07-01" }],
+    "bills": [{ "name": "Rent", "amount": 8000, "due_date": "2027-01-05" }],
+    "accounts": [{ "name": "UPI", "balance": 12000 }]
+  }
+}
